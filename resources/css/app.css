@@ -1,0 +1,162 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Solaris design tokens.
+ * Light values are the default; `[data-theme="dark"]` overrides them.
+ * `prefers-color-scheme` only applies before the user has made an explicit
+ * choice (i.e. no data-theme attribute is set yet).
+ */
+:root {
+    --bg: #f6ecdf;
+    --ink: #26201a;
+    --ink-soft: #5c5347;
+    --muted: #8a7358;
+    --surface: #efe3d2;
+    --surface2: #e8d9c4;
+    --card: #f1e6d6;
+    --accent: #d9603b;
+    --accent-soft: #e8813f;
+    --accent-ink: #fbf4ea;
+    --sand: #c9a87f;
+    --line: rgba(58, 40, 20, .14);
+    --line-soft: rgba(58, 40, 20, .08);
+    --shadow: 22px 30px 60px -34px rgba(120, 70, 30, .45);
+    --success: #2f9e6b;
+    --warning: #d99a2b;
+    --info: #3b7fd6;
+    --danger: #d9483a;
+}
+
+:root[data-theme="dark"] {
+    --bg: #221b14;
+    --ink: #f6efe3;
+    --ink-soft: #cebfa9;
+    --muted: #9c8b76;
+    --surface: #2e2620;
+    --surface2: #3b3228;
+    --card: #2a221b;
+    --accent: #f2894a;
+    --accent-soft: #f7a268;
+    --accent-ink: #221b14;
+    --sand: #8a7454;
+    --line: rgba(246, 235, 220, .14);
+    --line-soft: rgba(246, 235, 220, .07);
+    --shadow: 22px 30px 70px -30px rgba(0, 0, 0, .5);
+}
+
+@media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+        --bg: #221b14;
+        --ink: #f6efe3;
+        --ink-soft: #cebfa9;
+        --muted: #9c8b76;
+        --surface: #2e2620;
+        --surface2: #3b3228;
+        --card: #2a221b;
+        --accent: #f2894a;
+        --accent-soft: #f7a268;
+        --accent-ink: #221b14;
+        --sand: #8a7454;
+        --line: rgba(246, 235, 220, .14);
+        --line-soft: rgba(246, 235, 220, .07);
+        --shadow: 22px 30px 70px -30px rgba(0, 0, 0, .5);
+    }
+}
+
+html,
+body {
+    background: var(--bg);
+    color: var(--ink);
+}
+
+body {
+    transition: background .3s ease, color .3s ease;
+}
+
+::selection {
+    background: var(--accent);
+    color: var(--accent-ink);
+}
+
+/* Hides every native cursor while <CustomCursor> is mounted and enabled, so it
+   can draw its own. Pages opt out via a `customCursor = false` static on the
+   page component (see resources/js/app.jsx). */
+body.cc-active,
+body.cc-active * {
+    cursor: none !important;
+}
+
+/* Custom range slider thumbs used by RangeSlider / DualRangeSlider */
+input.so-range {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 8px;
+    border-radius: 999px;
+    outline: none;
+    padding: 0;
+    margin: 0;
+}
+input.so-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    border-radius: 999px;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    cursor: pointer;
+    box-shadow: 0 2px 7px rgba(0, 0, 0, .22);
+    transition: transform .15s;
+}
+input.so-range::-webkit-slider-thumb:hover {
+    transform: scale(1.18);
+}
+input.so-range::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 999px;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    cursor: pointer;
+}
+
+input.so-dual {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%;
+    height: 8px;
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent;
+    pointer-events: none;
+    margin: 0;
+}
+input.so-dual::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    pointer-events: auto;
+    width: 20px;
+    height: 20px;
+    border-radius: 999px;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .22);
+    transition: transform .15s;
+}
+input.so-dual::-webkit-slider-thumb:hover {
+    transform: scale(1.18);
+}
+input.so-dual::-moz-range-thumb {
+    pointer-events: auto;
+    width: 16px;
+    height: 16px;
+    border-radius: 999px;
+    background: var(--card);
+    border: 3px solid var(--accent);
+    cursor: pointer;
+}
