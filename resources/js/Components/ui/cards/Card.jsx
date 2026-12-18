@@ -4,7 +4,7 @@ import cn from '@/Components/ui/utils/cn';
 const PADDING = { none: '', sm: 'p-4', md: 'p-6', lg: 'p-[26px]' };
 
 /**
- * Barely-there background washes for the `gradient` prop — a soft tint fading
+ * Barely-there background washes for the 'gradient' prop — a soft tint fading
  * back into the card surface. All token-based, so they follow the light/dark
  * theme like the rest of Solaris.
  */
@@ -16,9 +16,9 @@ const SUBTLE_GRADIENTS = {
 };
 
 /**
- * The base surface every panel/card in the app sits on. `hoverLift` adds
+ * The base surface every panel/card in the app sits on. 'hoverLift' adds
  * the Solaris "lift + warm shadow" hover treatment used on project cards.
- * `gradient` gives the card a subtle background wash: `true` for the default
+ * 'gradient' gives the card a subtle background wash: 'true' for the default
  * "warm" tint, a preset key (warm | accent | cool | sand), or any custom CSS
  * gradient string.
  */
@@ -32,7 +32,6 @@ const Card = forwardRef(function Card(
     return (
         <Tag
             ref={ref}
-            data-cursor={hoverLift ? true : undefined}
             className={cn(
                 'border border-line rounded-[16px]',
                 !background && 'bg-card',

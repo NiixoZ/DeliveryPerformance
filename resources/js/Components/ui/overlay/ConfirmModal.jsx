@@ -5,7 +5,7 @@ import Title from '@/Components/ui/text/Title';
 import Paragraph from '@/Components/ui/text/Paragraph';
 
 /**
- * Confirmation / destructive-action dialog built on `Modal`. `variant`:
+ * Confirmation / destructive-action dialog built on 'Modal'. 'variant':
  * "default" (accent icon, left-aligned) or "danger" (red icon, centered,
  * full-width action buttons) — matches the two modal styles in the design.
  */
@@ -37,7 +37,7 @@ export default function ConfirmModal({
                         {icon}
                     </span>
                     {!danger && (
-                        <button type="button" onClick={onClose} data-cursor className="text-muted text-[19px] px-1.5 hover:text-accent">
+                        <button type="button" onClick={onClose} className="text-muted text-[19px] px-1.5 hover:text-accent">
                             <HiXMark />
                         </button>
                     )}

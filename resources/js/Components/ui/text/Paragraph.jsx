@@ -3,7 +3,7 @@ import Text from '@/Components/ui/text/Text';
 
 /**
  * Body copy. Defaults to the warm, readable "ink-soft" tone used for
- * descriptions throughout Solaris; pass `lead` for a slightly larger
+ * descriptions throughout Solaris; pass 'lead' for a slightly larger
  * intro paragraph.
  */
 const Paragraph = forwardRef(function Paragraph({ lead = false, color = 'ink-soft', size, className, children, ...rest }, ref) {

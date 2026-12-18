@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 
 /**
- * Calls `onOutside` when a click happens outside of any of the given refs.
+ * Calls 'onOutside' when a click happens outside of any of the given refs.
  * @param {boolean} active - only listens while true.
  * @param {Array<import('react').RefObject>} refs
  * @param {() => void} onOutside

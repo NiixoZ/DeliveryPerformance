@@ -1,7 +1,7 @@
 import cn from '@/Components/ui/utils/cn';
 
 /**
- * Pure-CSS hover tooltip. Wrap any trigger element as `children`; the
+ * Pure-CSS hover tooltip. Wrap any trigger element as 'children'; the
  * bubble is positioned above it and fades in on hover/focus.
  */
 export default function Tooltip({ content, variant = 'accent', className, children }) {

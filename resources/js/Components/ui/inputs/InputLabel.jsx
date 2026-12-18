@@ -1,8 +1,8 @@
 import Text from '@/Components/ui/text/Text';
 
 /**
- * Label for a form field. Accepts either `value` (Breeze-style API) or
- * `children`.
+ * Label for a form field. Accepts either 'value' (Breeze-style API) or
+ * 'children'.
  */
 export default function InputLabel({ value, className = '', children, ...rest }) {
     return (

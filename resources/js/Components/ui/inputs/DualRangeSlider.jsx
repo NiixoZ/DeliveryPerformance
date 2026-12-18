@@ -2,7 +2,7 @@ import cn from '@/Components/ui/utils/cn';
 
 /**
  * Two-thumb range slider for picking a [min, max] window (e.g. a price
- * range). `value` = [min, max], `onChange([min, max])`.
+ * range). 'value' = [min, max], 'onChange([min, max])'.
  */
 export default function DualRangeSlider({ min = 0, max = 100, value, onChange, label, unit = '', className }) {
     const [lo, hi] = value;

@@ -2,9 +2,9 @@ import useControllableState from '@/Components/ui/utils/useControllableState';
 import cn from '@/Components/ui/utils/cn';
 
 /**
- * Pill tab list + fading panel. `tabs`: [{ label, title, body }] (or pass
- * `render(activeTab)` to render custom panel content). Works controlled
- * (`value`/`onChange`, 0-based index) or uncontrolled (`defaultValue`).
+ * Pill tab list + fading panel. 'tabs': [{ label, title, body }] (or pass
+ * 'render(activeTab)' to render custom panel content). Works controlled
+ * ('value'/'onChange', 0-based index) or uncontrolled ('defaultValue').
  */
 export default function Tabs({ tabs = [], value, defaultValue = 0, onChange, render, className }) {
     const [active, setActive] = useControllableState({ value, defaultValue, onChange });
@@ -18,7 +18,6 @@ export default function Tabs({ tabs = [], value, defaultValue = 0, onChange, ren
                         key={tab.label}
                         type="button"
                         onClick={() => setActive(i)}
-                        data-cursor
                         className={cn(
                             'flex-1 text-[13.5px] font-semibold px-3.5 py-2.5 rounded-[8px] border-none cursor-pointer transition-colors duration-200',
                             i === active ? 'bg-accent text-accent-ink shadow-[0_6px_16px_-6px_var(--accent)]' : 'bg-transparent text-muted',

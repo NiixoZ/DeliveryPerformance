@@ -3,8 +3,8 @@ import { HiChevronDown } from 'react-icons/hi2';
 import cn from '@/Components/ui/utils/cn';
 
 /**
- * FAQ-style accordion. `items`: [{ title, content }]. By default only one
- * panel is open at a time; pass `allowMultiple` to let several stay open.
+ * FAQ-style accordion. 'items': [{ title, content }]. By default only one
+ * panel is open at a time; pass 'allowMultiple' to let several stay open.
  */
 export default function Accordion({ items = [], allowMultiple = false, defaultOpen = 0, className }) {
     const [openSet, setOpenSet] = useState(() => new Set(defaultOpen === null ? [] : [defaultOpen]));
@@ -30,7 +30,6 @@ export default function Accordion({ items = [], allowMultiple = false, defaultOp
                     <div key={item.title} className={cn('bg-card border rounded-[16px] overflow-hidden transition-colors duration-200', open ? 'border-accent' : 'border-line')}>
                         <div
                             onClick={() => toggle(i)}
-                            data-cursor
                             className="flex items-center justify-between gap-3.5 px-5 py-[18px] cursor-pointer"
                         >
                             <span className="font-display font-semibold text-[15px] text-ink">{item.title}</span>

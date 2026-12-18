@@ -2,7 +2,7 @@ import Logo from '@/Components/ui/branding/Logo';
 
 /**
  * Dark site footer: logo + description + socials, link columns, and a
- * bottom bar with copyright + legal links. `columns`: [{ title, links }].
+ * bottom bar with copyright + legal links. 'columns': [{ title, links }].
  */
 export default function Footer({ label = 'App', description, socials = [], columns = [], copyright, legalLinks = [] }) {
     return (
@@ -17,7 +17,6 @@ export default function Footer({ label = 'App', description, socials = [], colum
                         {socials.map((s) => (
                             <span
                                 key={s.label}
-                                data-cursor
                                 className="w-9 h-9 rounded-[12px] bg-[color-mix(in_srgb,var(--bg)_14%,transparent)] flex items-center justify-center cursor-pointer font-mono text-[13px] transition-colors duration-200 hover:bg-accent hover:text-accent-ink"
                             >
                                 {s.label}
@@ -31,7 +30,7 @@ export default function Footer({ label = 'App', description, socials = [], colum
                         <div className="font-mono text-[10.5px] tracking-wide uppercase opacity-60 mb-3.5">{col.title}</div>
                         <div className="flex flex-col gap-2.5">
                             {col.links.map((link) => (
-                                <span key={link} data-cursor className="text-[13.5px] opacity-80 cursor-pointer transition-opacity duration-200 hover:opacity-100 hover:text-accent-soft">
+                                <span key={link} className="text-[13.5px] opacity-80 cursor-pointer transition-opacity duration-200 hover:opacity-100 hover:text-accent-soft">
                                     {link}
                                 </span>
                             ))}
@@ -44,7 +43,7 @@ export default function Footer({ label = 'App', description, socials = [], colum
                 <span className="font-mono">{copyright}</span>
                 <div className="flex gap-4.5">
                     {legalLinks.map((link) => (
-                        <span key={link} data-cursor className="cursor-pointer hover:opacity-100">
+                        <span key={link} className="cursor-pointer hover:opacity-100">
                             {link}
                         </span>
                     ))}

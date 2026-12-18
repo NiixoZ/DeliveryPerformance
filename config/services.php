@@ -42,7 +42,7 @@ return [
     |
     | Credentials for the social login providers wired through Laravel
     | Socialite (see App\Http\Controllers\Auth\OAuthController). A provider
-    | only shows up on the login screen once its `client_id` is set — leaving
+    | only shows up on the login screen once its 'client_id' is set — leaving
     | the env vars empty simply hides it. The display metadata (label, order)
     | lives in config/oauth.php.
     |

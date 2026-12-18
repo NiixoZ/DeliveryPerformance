@@ -3,7 +3,7 @@ import cn from '@/Components/ui/utils/cn';
 /**
  * Preset gradients, all built from the Solaris CSS tokens so they stay
  * theme-aware (they shift with light/dark like the rest of the system).
- * `text`/`deco` carry a readable foreground + decorative-ring color for each.
+ * 'text'/'deco' carry a readable foreground + decorative-ring color for each.
  */
 const GRADIENTS = {
     sunset: { bg: 'linear-gradient(135deg, var(--accent-soft), var(--accent))', text: 'var(--accent-ink)', deco: 'var(--accent-ink)' },
@@ -15,9 +15,9 @@ const GRADIENTS = {
 };
 
 /**
- * Gradient-filled container in the Solaris style (a sibling of `AccentCard`
- * with a moving color wash). `gradient` is a preset key (sunset, ember, sand,
- * ocean, grove, dusk) or any custom CSS gradient string. `deco` toggles the
+ * Gradient-filled container in the Solaris style (a sibling of 'AccentCard'
+ * with a moving color wash). 'gradient' is a preset key (sunset, ember, sand,
+ * ocean, grove, dusk) or any custom CSS gradient string. 'deco' toggles the
  * decorative dashed ring in the corner.
  */
 export default function GradientCard({ as: Tag = 'div', gradient = 'sunset', deco = true, className, style, children, ...rest }) {

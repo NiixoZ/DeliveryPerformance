@@ -6,7 +6,6 @@ export default function NavLink({ active = false, className = '', children, ...r
     return (
         <Link
             {...rest}
-            data-cursor
             className={cn(
                 'inline-flex items-center border-b-2 px-1 pt-1 text-sm font-semibold leading-5 transition-colors duration-150 focus:outline-none',
                 active ? 'border-accent text-ink' : 'border-transparent text-ink-soft hover:text-ink hover:border-line',

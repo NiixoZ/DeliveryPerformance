@@ -6,7 +6,6 @@ export default function ListRow({ badge, title, subtitle, active = false, onClic
     return (
         <div
             onClick={onClick}
-            data-cursor
             className={cn(
                 'flex items-center gap-3.5 px-3 py-3.5 rounded-[12px] cursor-pointer transition-colors duration-150 hover:bg-surface2',
                 active && 'bg-surface2',

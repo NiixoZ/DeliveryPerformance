@@ -15,7 +15,7 @@ const COLORS = {
 
 /**
  * Avatar with initials or an image, an optional online/offline status
- * dot, and a ring so it can be stacked in an `AvatarGroup`.
+ * dot, and a ring so it can be stacked in an 'AvatarGroup'.
  */
 export default function Avatar({ initials, src, alt = '', color = 'accent', size = 'md', status, ringed = false, className }) {
     return (

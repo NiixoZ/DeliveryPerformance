@@ -2,8 +2,8 @@ import { forwardRef } from 'react';
 import cn from '@/Components/ui/utils/cn';
 
 /**
- * Floating card used by every dropdown-like component. `placement` flips
- * it above/below the trigger, `align` controls horizontal anchoring.
+ * Floating card used by every dropdown-like component. 'placement' flips
+ * it above/below the trigger, 'align' controls horizontal anchoring.
  */
 const PopoverPanel = forwardRef(function PopoverPanel({ placement = 'bottom', align = 'start', width = 'trigger', className, children }, ref) {
     return (

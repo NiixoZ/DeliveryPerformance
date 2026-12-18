@@ -10,8 +10,8 @@ const HUES = {
 };
 
 /**
- * Status badge ("En ligne", "En cours", ...). `hue` picks the semantic
- * color, `dot` toggles the small status dot, `solid` renders it as a
+ * Status badge ("En ligne", "En cours", ...). 'hue' picks the semantic
+ * color, 'dot' toggles the small status dot, 'solid' renders it as a
  * filled pill (e.g. "Nouveau") instead of the soft-tinted default.
  */
 export default function Badge({ hue = 'neutral', dot = true, solid = false, size = 'md', className, children }) {

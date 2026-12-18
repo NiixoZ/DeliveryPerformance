@@ -10,9 +10,9 @@ const HUES = {
 };
 
 /**
- * Inline message banner. `variant`: success | info | warning | danger.
- * `dismissible` shows a close button and hides the alert once clicked
- * (uncontrolled — pass `onDismiss` to also react to it from the parent).
+ * Inline message banner. 'variant': success | info | warning | danger.
+ * 'dismissible' shows a close button and hides the alert once clicked
+ * (uncontrolled — pass 'onDismiss' to also react to it from the parent).
  */
 export default function Alert({ variant = 'info', title, tag, onDismiss, dismissible = false, children, className }) {
     const [dismissed, setDismissed] = useState(false);
@@ -58,7 +58,6 @@ export default function Alert({ variant = 'info', title, tag, onDismiss, dismiss
                         setDismissed(true);
                         onDismiss?.();
                     }}
-                    data-cursor
                     style={{ color: hue.var }}
                     className="text-[17px] px-1 flex-none opacity-70 hover:opacity-100 transition-opacity duration-150"
                 >

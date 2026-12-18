@@ -7,7 +7,7 @@ const ToastContext = createContext(null);
 const LEAVE_MS = 200;
 let idSeq = 0;
 
-/** Mounts once near the app root; lets any component call `useToast().show(...)` to fire a toast. */
+/** Mounts once near the app root; lets any component call 'useToast().show(...)' to fire a toast. */
 export function ToastProvider({ children }) {
     const [toasts, setToasts] = useState([]);
 

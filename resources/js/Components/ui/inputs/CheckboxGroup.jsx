@@ -2,7 +2,7 @@ import Checkbox from '@/Components/ui/inputs/Checkbox';
 
 /**
  * A vertical list of checkboxes sharing on/off state, e.g. a set of
- * multi-select preferences. `items`: [{ label, checked }], `onToggle(index)`.
+ * multi-select preferences. 'items': [{ label, checked }], 'onToggle(index)'.
  */
 export default function CheckboxGroup({ items = [], onToggle, className }) {
     return (

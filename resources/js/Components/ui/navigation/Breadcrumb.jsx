@@ -2,9 +2,9 @@ import { HiChevronRight } from 'react-icons/hi2';
 import cn from '@/Components/ui/utils/cn';
 
 /**
- * Breadcrumb trail. `items`: [{ label, href, icon }] — the last item is
- * rendered as the (non-clickable) current page. `variant="chips"` renders
- * the pill/mono style, `variant="simple"` (default) the plain text style.
+ * Breadcrumb trail. 'items': [{ label, href, icon }] — the last item is
+ * rendered as the (non-clickable) current page. 'variant="chips"' renders
+ * the pill/mono style, 'variant="simple"' (default) the plain text style.
  */
 export default function Breadcrumb({ items = [], variant = 'simple', className }) {
     const isLast = (i) => i === items.length - 1;
@@ -21,7 +21,6 @@ export default function Breadcrumb({ items = [], variant = 'simple', className }
                             ) : (
                                 <a
                                     href={item.href ?? '#'}
-                                    data-cursor
                                     className={cn(
                                         'text-ink-soft no-underline transition-colors duration-200 hover:text-accent',
                                         i === 0 && 'flex items-center gap-1.5 bg-surface border border-line px-3 py-1.5 rounded-full',
@@ -46,7 +45,7 @@ export default function Breadcrumb({ items = [], variant = 'simple', className }
                         {isLast(i) ? (
                             <span className="text-ink font-bold">{item.label}</span>
                         ) : (
-                            <a href={item.href ?? '#'} data-cursor className="text-muted no-underline font-semibold transition-colors duration-200 hover:text-accent">
+                            <a href={item.href ?? '#'} className="text-muted no-underline font-semibold transition-colors duration-200 hover:text-accent">
                                 {item.label}
                             </a>
                         )}

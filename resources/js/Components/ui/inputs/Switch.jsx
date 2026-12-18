@@ -1,6 +1,6 @@
 import cn from '@/Components/ui/utils/cn';
 
-/** Toggle switch. Controlled: pass `checked` + `onChange(nextChecked)`. */
+/** Toggle switch. Controlled: pass 'checked' + 'onChange(nextChecked)'. */
 export default function Switch({ checked = false, onChange, label, disabled = false, className }) {
     return (
         <label className={cn('flex items-center justify-between gap-3', disabled ? 'cursor-not-allowed opacity-50' : 'cursor-pointer', className)}>

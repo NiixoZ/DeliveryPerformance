@@ -4,7 +4,7 @@ import useOutsideClick from '@/Components/ui/utils/useOutsideClick';
 /**
  * Shared open/close + flip-direction logic for every dropdown-like
  * component (Select, Combobox, DropdownMenu, ...). Works controlled
- * (pass `open`/`onOpenChange`) or uncontrolled (pass neither).
+ * (pass 'open'/'onOpenChange') or uncontrolled (pass neither).
  */
 export default function usePopover({ open: openProp, defaultOpen = false, onOpenChange } = {}) {
     const [openState, setOpenState] = useState(defaultOpen);

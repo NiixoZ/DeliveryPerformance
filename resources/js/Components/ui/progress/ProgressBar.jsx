@@ -1,6 +1,6 @@
 import cn from '@/Components/ui/utils/cn';
 
-/** Labeled progress bar, or a bare track when `label` is omitted (pass an `items` array for a stacked list instead). */
+/** Labeled progress bar, or a bare track when 'label' is omitted (pass an 'items' array for a stacked list instead). */
 export default function ProgressBar({ label, value = 0, max = 100, className }) {
     const pct = Math.min(100, Math.max(0, (value / max) * 100));
 

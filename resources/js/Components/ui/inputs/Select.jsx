@@ -4,10 +4,10 @@ import PopoverPanel from '@/Components/ui/overlay/PopoverPanel';
 import cn from '@/Components/ui/utils/cn';
 
 /**
- * Custom (non-native) select dropdown. `options`: array of strings or
- * `{ label, value }` objects. `value`/`onChange(value)` control the pick.
+ * Custom (non-native) select dropdown. 'options': array of strings or
+ * '{ label, value }' objects. 'value'/'onChange(value)' control the pick.
  */
-export default function Select({ options = [], value, onChange, placeholder = 'Sélectionner…', error = false, className }) {
+export default function Select({ options = [], value, onChange, placeholder = 'Sélectionner...', error = false, className }) {
     const { open, toggle, close, placement, triggerRef, contentRef } = usePopover();
 
     const normalized = options.map((o) => (typeof o === 'string' ? { label: o, value: o } : o));
@@ -18,7 +18,6 @@ export default function Select({ options = [], value, onChange, placeholder = 'S
             <div
                 ref={triggerRef}
                 onClick={toggle}
-                data-cursor
                 className={cn(
                     'flex items-center justify-between gap-2.5 bg-bg border rounded-[12px] px-3.5 py-3 cursor-pointer transition-colors duration-200',
                     error ? 'border-danger' : open ? 'border-accent' : 'border-line',
@@ -38,7 +37,6 @@ export default function Select({ options = [], value, onChange, placeholder = 'S
                                     onChange?.(option.value);
                                     close();
                                 }}
-                                data-cursor
                                 className={cn(
                                     'flex items-center justify-between text-sm px-3 py-2.5 rounded-[8px] cursor-pointer transition-colors duration-150 hover:bg-surface2',
                                     active ? 'font-bold text-ink' : 'font-medium text-ink',

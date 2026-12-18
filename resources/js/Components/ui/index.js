@@ -90,8 +90,6 @@ export { default as Gallery } from '@/Components/ui/carousel/Gallery';
 export { default as Footer } from '@/Components/ui/layout/Footer';
 export { default as Marquee } from '@/Components/ui/layout/Marquee';
 
-// effects
-export { default as CustomCursor } from '@/Components/ui/effects/CustomCursor';
 
 // utils
 export { default as cn } from '@/Components/ui/utils/cn';

@@ -26,9 +26,9 @@ const WEIGHTS = {
 
 /**
  * The single button primitive for the whole app. Fully parameterized:
- * `variant` picks the color scheme, `size` the padding/text size, and
- * `textWeight` / `rounded` / `fullWidth` fine-tune the rest. Renders a
- * `<button>` by default but accepts `as="a"` or `as={Link}` (Inertia) to
+ * 'variant' picks the color scheme, 'size' the padding/text size, and
+ * 'textWeight' / 'rounded' / 'fullWidth' fine-tune the rest. Renders a
+ * '<button>' by default but accepts 'as="a"' or 'as={Link}' (Inertia) to
  * render any element/component while keeping the same look.
  */
 const Button = forwardRef(function Button(
@@ -55,7 +55,6 @@ const Button = forwardRef(function Button(
             ref={ref}
             disabled={isButtonTag ? disabled : undefined}
             aria-disabled={!isButtonTag ? disabled : undefined}
-            data-cursor
             className={cn(
                 'inline-flex items-center justify-center whitespace-nowrap transition-all duration-200 ease-out cursor-pointer select-none',
                 'focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-bg',

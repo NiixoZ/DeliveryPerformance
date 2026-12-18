@@ -51,7 +51,6 @@ export default function Login({ status, canResetPassword, initialTab = 'login', 
                         key={key}
                         type="button"
                         onClick={() => switchTab(key)}
-                        data-cursor
                         className={cn(
                             'flex-1 rounded-[8px] border-none px-3.5 py-2.5 text-[13.5px] font-semibold transition-colors duration-200',
                             tab === key ? 'bg-accent text-accent-ink shadow-[0_6px_16px_-6px_var(--accent)]' : 'bg-transparent text-muted hover:text-ink',

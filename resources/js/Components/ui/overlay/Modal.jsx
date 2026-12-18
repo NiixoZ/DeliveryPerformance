@@ -10,7 +10,7 @@ const MAX_WIDTH = {
 
 /**
  * Base modal (focus trap + ESC + scroll lock via headlessui, Solaris
- * styling on top). `show`/`onClose`/`closeable`/`maxWidth`/`children` —
+ * styling on top). 'show'/'onClose'/'closeable'/'maxWidth'/'children' —
  * a drop-in replacement for the old Breeze Modal.
  */
 export default function Modal({ children, show = false, maxWidth = '2xl', closeable = true, onClose = () => {} }) {

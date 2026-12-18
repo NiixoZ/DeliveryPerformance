@@ -4,8 +4,8 @@ import cn from '@/Components/ui/utils/cn';
 
 /**
  * Multi-card horizontal gallery ("Projets récents") with prev/next
- * controls and a bottom scroll-progress bar. `items`: [{ title, cat,
- * glyph, bg, fg }], `cardWidth` in px, `visible` = how many cards show.
+ * controls and a bottom scroll-progress bar. 'items': [{ title, cat,
+ * glyph, bg, fg }], 'cardWidth' in px, 'visible' = how many cards show.
  */
 export default function Gallery({ title = 'Galerie', items = [], visible = 3, cardWidth = 232, gap = 16, className }) {
     const [index, setIndex] = useState(0);
@@ -19,10 +19,10 @@ export default function Gallery({ title = 'Galerie', items = [], visible = 3, ca
             <div className="flex items-center justify-between mb-4">
                 <span className="font-display font-semibold text-[17px] text-ink">{title}</span>
                 <div className="flex gap-2">
-                    <button type="button" onClick={prev} disabled={index === 0} data-cursor className="w-[38px] h-[38px] rounded-[12px] border border-line bg-bg text-ink flex items-center justify-center transition-colors duration-200 hover:border-accent hover:text-accent disabled:opacity-40">
+                    <button type="button" onClick={prev} disabled={index === 0} className="w-[38px] h-[38px] rounded-[12px] border border-line bg-bg text-ink flex items-center justify-center transition-colors duration-200 hover:border-accent hover:text-accent disabled:opacity-40">
                         <HiChevronLeft />
                     </button>
-                    <button type="button" onClick={next} disabled={index === maxIndex} data-cursor className="w-[38px] h-[38px] rounded-[12px] border border-line bg-bg text-ink flex items-center justify-center transition-colors duration-200 hover:border-accent hover:text-accent disabled:opacity-40">
+                    <button type="button" onClick={next} disabled={index === maxIndex} className="w-[38px] h-[38px] rounded-[12px] border border-line bg-bg text-ink flex items-center justify-center transition-colors duration-200 hover:border-accent hover:text-accent disabled:opacity-40">
                         <HiChevronRight />
                     </button>
                 </div>
@@ -35,7 +35,6 @@ export default function Gallery({ title = 'Galerie', items = [], visible = 3, ca
                     {items.map((item) => (
                         <div
                             key={item.title}
-                            data-cursor
                             className="flex-none bg-bg border border-line rounded-[18px] overflow-hidden transition-all duration-200 hover:border-accent hover:-translate-y-1 hover:shadow-warm"
                             style={{ width: cardWidth }}
                         >

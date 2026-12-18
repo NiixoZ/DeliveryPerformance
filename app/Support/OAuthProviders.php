@@ -6,7 +6,7 @@ namespace App\Support;
  * Single source of truth for which social login providers are available.
  *
  * A provider is "enabled" when it is listed in config/oauth.php AND has a
- * `client_id` configured in config/services.php. This keeps the login screen
+ * 'client_id' configured in config/services.php. This keeps the login screen
  * and the OAuth controller in agreement, and means the buttons appear (and the
  * routes accept a provider) purely as a function of configuration.
  */
@@ -15,7 +15,7 @@ class OAuthProviders
     /**
      * The whole provider catalog, shaped for the front-end (Inertia) login
      * page. Every provider is returned so its button always shows; the
-     * `enabled` flag tells whether credentials are configured yet.
+     * 'enabled' flag tells whether credentials are configured yet.
      *
      * @return array<int, array{name: string, label: string, driver: string, enabled: bool}>
      */

@@ -22,6 +22,7 @@
         "vite": "^8.0.0"
     },
     "dependencies": {
+        "motion": "^15.0.3",
         "react-icons": "^5.7.0"
     }
 }

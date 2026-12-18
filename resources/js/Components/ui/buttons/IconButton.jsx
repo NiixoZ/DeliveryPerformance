@@ -22,7 +22,6 @@ const IconButton = forwardRef(function IconButton(
         <Tag
             ref={ref}
             aria-label={label}
-            data-cursor
             className={cn(
                 'inline-flex items-center justify-center rounded-full cursor-pointer transition-all duration-200 ease-out',
                 'focus:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-bg',

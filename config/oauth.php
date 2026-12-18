@@ -9,10 +9,10 @@ return [
     |
     | Display metadata for each social login provider. A provider listed here
     | is offered on the login screen ONLY when its credentials are configured
-    | in config/services.php (i.e. its `client_id` is set) — so this catalog
+    | in config/services.php (i.e. its 'client_id' is set) — so this catalog
     | can safely list providers you haven't finished wiring up yet.
     |
-    | `driver` is the Socialite driver name. Built-in drivers (google) work out
+    | 'driver' is the Socialite driver name. Built-in drivers (google) work out
     | of the box; others (discord) come from the socialiteproviders.com
     | community packages. Your own cross-project SSO can be plugged in as a
     | custom Socialite driver registered via Socialite::extend() in a service

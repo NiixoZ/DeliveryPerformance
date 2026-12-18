@@ -1,7 +1,7 @@
 import { forwardRef } from 'react';
 import cn from '@/Components/ui/utils/cn';
 
-/** Single custom radio button, backed by a real (visually hidden) native `<input type="radio">`. */
+/** Single custom radio button, backed by a real (visually hidden) native '<input type="radio">'. */
 const Radio = forwardRef(function Radio({ label, className, checked, ...rest }, ref) {
     return (
         <label className={cn('inline-flex items-center gap-3 cursor-pointer', className)}>

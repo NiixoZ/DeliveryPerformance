@@ -6,7 +6,7 @@ import cn from '@/Components/ui/utils/cn';
 
 /**
  * Search field with a leading icon and an attached "Rechercher" button.
- * Pass `onSearch` to handle the submit; omit `buttonLabel` to hide the button
+ * Pass 'onSearch' to handle the submit; omit 'buttonLabel' to hide the button
  * and use it as a plain live-search field instead.
  */
 const InputSearch = forwardRef(function InputSearch({ error = false, onSearch, buttonLabel = 'Rechercher', className, ...rest }, ref) {

@@ -10,9 +10,9 @@ const LEVELS = {
 };
 
 /**
- * Heading built on top of `Text`. `level` (1-4, or "display") picks the
- * default tag + type scale; pass `as` to render a different tag while
- * keeping that level's styling (e.g. a level=2 title rendered as a `span`).
+ * Heading built on top of 'Text'. 'level' (1-4, or "display") picks the
+ * default tag + type scale; pass 'as' to render a different tag while
+ * keeping that level's styling (e.g. a level=2 title rendered as a 'span').
  * Any Text prop (size, color, weight, ...) can still override the default.
  */
 const Title = forwardRef(function Title({ level = 2, as, children, ...rest }, ref) {

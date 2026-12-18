@@ -1,8 +1,8 @@
 import { useCallback, useState } from 'react';
 
 /**
- * Lets a component work both controlled (`value`/`onChange` passed) and
- * uncontrolled (only `defaultValue` passed).
+ * Lets a component work both controlled ('value'/'onChange' passed) and
+ * uncontrolled (only 'defaultValue' passed).
  * @param {{ value?: any, defaultValue?: any, onChange?: (value: any) => void }} options
  * @returns {[any, (value: any) => void]}
  */

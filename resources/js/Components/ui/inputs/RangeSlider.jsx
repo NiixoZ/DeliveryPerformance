@@ -2,8 +2,8 @@ import { forwardRef } from 'react';
 import cn from '@/Components/ui/utils/cn';
 
 /**
- * Single-thumb range slider with a filled track. `value`/`onChange(number)`,
- * `label` + `unit` render the value readout above the track like the design.
+ * Single-thumb range slider with a filled track. 'value'/'onChange(number)',
+ * 'label' + 'unit' render the value readout above the track like the design.
  */
 const RangeSlider = forwardRef(function RangeSlider({ min = 0, max = 100, value, onChange, label, unit = '', className, trackClassName }, ref) {
     const pct = ((value - min) / (max - min)) * 100;

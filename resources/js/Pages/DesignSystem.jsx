@@ -77,7 +77,7 @@ const COLOR_TOKENS = [
 
 const CATALOG = [
     { cat: 'Texte', items: [
-        ['Text', 'ui/text/Text.jsx', 'Primitive de base : taille, couleur, poids, famille, balise (as).'],
+        ['Text', 'ui/text/Text.jsx', 'Primitive de base: taille, couleur, poids, famille, balise (as).'],
         ['Title', 'ui/text/Title.jsx', 'Titre h1-h4 basé sur Text, échelle par niveau.'],
         ['Paragraph', 'ui/text/Paragraph.jsx', 'Paragraphe de corps de texte.'],
         ['Eyebrow', 'ui/text/Eyebrow.jsx', 'Label mono majuscule au-dessus des sections.'],
@@ -88,13 +88,13 @@ const CATALOG = [
         ['IconButton', 'ui/buttons/IconButton.jsx', 'Bouton rond icône seule.'],
     ]},
     { cat: 'Badges', items: [
-        ['Badge', 'ui/badges/Badge.jsx', 'Statut avec pastille (En ligne, En cours…).'],
+        ['Badge', 'ui/badges/Badge.jsx', 'Statut avec pastille (En ligne, En cours...).'],
         ['Tag', 'ui/badges/Tag.jsx', 'Pastille compétence/techno.'],
         ['CountBadge', 'ui/badges/CountBadge.jsx', 'Compteur rond (notifications).'],
     ]},
     { cat: 'Avatars', items: [
         ['Avatar', 'ui/avatar/Avatar.jsx', 'Initiales/image + statut.'],
-        ['AvatarGroup', 'ui/avatar/AvatarGroup.jsx', 'Pile d’avatars avec +N.'],
+        ['AvatarGroup', 'ui/avatar/AvatarGroup.jsx', "Pile d'avatars avec +N."],
     ]},
     { cat: 'Cartes', items: [
         ['Card', 'ui/cards/Card.jsx', 'Surface de base, hover soulevé optionnel.'],
@@ -103,7 +103,7 @@ const CATALOG = [
     ]},
     { cat: 'Champs de formulaire', items: [
         ['InputLabel', 'ui/inputs/InputLabel.jsx', 'Label de champ.'],
-        ['InputError', 'ui/inputs/InputError.jsx', 'Message d’erreur.'],
+        ['InputError', 'ui/inputs/InputError.jsx', "Message d'erreur."],
         ['InputText', 'ui/inputs/InputText.jsx', 'Champ texte de base.'],
         ['InputEmail', 'ui/inputs/InputEmail.jsx', 'Champ e-mail avec icône.'],
         ['InputNumber', 'ui/inputs/InputNumber.jsx', 'Champ numérique (mono).'],
@@ -120,8 +120,8 @@ const CATALOG = [
     ]},
     { cat: 'Navigation', items: [
         ['NavLink / ResponsiveNavLink', 'ui/navigation/NavLink.jsx', 'Liens de nav desktop/mobile.'],
-        ['Breadcrumb', 'ui/navigation/Breadcrumb.jsx', 'Fil d’ariane (simple ou chips).'],
-        ['DropdownMenu', 'ui/navigation/DropdownMenu.jsx', 'Menu d’actions.'],
+        ['Breadcrumb', 'ui/navigation/Breadcrumb.jsx', "Fil d'ariane (simple ou chips)."],
+        ['DropdownMenu', 'ui/navigation/DropdownMenu.jsx', "Menu d'actions."],
         ['ListRow', 'ui/navigation/ListRow.jsx', 'Ligne cliquable avec badge.'],
         ['NavBar', 'ui/navigation/NavBar.jsx', 'Barre de navigation claire/sombre.'],
         ['Tabs', 'ui/navigation/Tabs.jsx', 'Onglets avec panneau animé.'],
@@ -149,7 +149,6 @@ const CATALOG = [
         ['Footer', 'ui/layout/Footer.jsx', 'Pied de page complet.'],
         ['Marquee', 'ui/layout/Marquee.jsx', 'Bandeau défilant infini.'],
         ['Logo', 'ui/branding/Logo.jsx', 'Marque + wordmark.'],
-        ['CustomCursor', 'ui/effects/CustomCursor.jsx', 'Curseur personnalisé (desktop uniquement).'],
     ]},
 ];
 
@@ -329,7 +328,7 @@ function DesignSystemContent() {
                             Boutons
                         </MonoText>
                         <div className="flex flex-wrap gap-2.5 items-center">
-                            <Button variant="primary">Primaire →</Button>
+                            <Button variant="primary">Primaire {'->'}</Button>
                             <Button variant="secondary">Secondaire</Button>
                             <Button variant="danger">Danger</Button>
                             <IconButton label="Ajouter">＋</IconButton>
@@ -440,7 +439,7 @@ function DesignSystemContent() {
                         </div>
                         <label className="flex flex-col gap-1.5">
                             <InputLabel value="Message" />
-                            <Textarea placeholder="Parlez-moi de votre projet…" />
+                            <Textarea placeholder="Parlez-moi de votre projet..." />
                         </label>
                         <label className="flex flex-col gap-1.5">
                             <InputLabel value="Disponibilité" />
@@ -468,7 +467,7 @@ function DesignSystemContent() {
                             <InputSearch
                                 value={search}
                                 onChange={(e) => setSearch(e.target.value)}
-                                onSearch={() => setSearchMsg(search.trim() ? `Recherche : « ${search.trim()} »` : 'Saisissez un mot-clé')}
+                                onSearch={() => setSearchMsg(search.trim() ? `Recherche: "${search.trim()}"` : 'Saisissez un mot-clé')}
                             />
                             {searchMsg && <MonoText size="xs">{searchMsg}</MonoText>}
                         </label>
@@ -597,7 +596,6 @@ function DesignSystemContent() {
                         <button
                             type="button"
                             onClick={() => setAlertOpen(true)}
-                            data-cursor
                             className="flex items-center justify-center gap-2 border border-dashed border-line rounded-[16px] px-4 py-4 font-mono text-xs text-muted hover:border-accent hover:text-accent"
                         >
                             ↺ Restaurer l'alerte
@@ -626,9 +624,9 @@ function DesignSystemContent() {
             <Section index="09 — Onglets" title="Tabs">
                 <Tabs
                     tabs={[
-                        { label: 'Aperçu', title: 'Vue d’ensemble', body: 'Le composant Tabs organise le contenu en sections navigables.' },
+                        { label: 'Aperçu', title: "Vue d'ensemble", body: 'Le composant Tabs organise le contenu en sections navigables.' },
                         { label: 'Détails', title: 'Détails techniques', body: 'Chaque panneau apparaît avec un fondu.' },
-                        { label: 'Activité', title: 'Journal d’activité', body: 'Affiche l’historique récent : commits, déploiements…' },
+                        { label: 'Activité', title: "Journal d'activité", body: "Affiche l'historique récent: commits, déploiements..." },
                     ]}
                 />
             </Section>
@@ -639,7 +637,7 @@ function DesignSystemContent() {
                     items={[
                         { title: 'Comment réutiliser ces composants ?', content: 'Importez-les depuis resources/js/Components/ui — chacun est autonome et paramétrable.' },
                         { title: 'Le système est-il responsive ?', content: 'Oui, tout est construit avec les utilitaires responsive de Tailwind.' },
-                        { title: 'Puis-je changer la couleur d’accent ?', content: 'Modifiez --accent dans app.css : toute l’interface se met à jour.' },
+                        { title: "Puis-je changer la couleur d'accent ?", content: "Modifiez --accent dans app.css: toute l'interface se met à jour." },
                     ]}
                 />
             </Section>
@@ -743,7 +741,7 @@ function DesignSystemContent() {
                     <Button variant="danger" onClick={() => setDangerOpen(true)}>
                         Modale danger
                     </Button>
-                    <Tooltip content="Info-bulle Solaris…">
+                    <Tooltip content="Info-bulle Solaris...">
                         <Button variant="outline">Survole-moi</Button>
                     </Tooltip>
                     <Tooltip content="Besoin d'aide ?" variant="card">
@@ -758,7 +756,7 @@ function DesignSystemContent() {
                     onConfirm={() => setModalOpen(false)}
                     icon="⚙"
                     title="Confirmer l'action"
-                    description="Cette modale utilise les tokens du design system : fond en carte, overlay flouté et animation d'apparition."
+                    description="Cette modale utilise les tokens du design system: fond en carte, overlay flouté et animation d'apparition."
                 />
                 <ConfirmModal
                     show={dangerOpen}
@@ -798,7 +796,7 @@ function DesignSystemContent() {
                 </MonoText>
                 <Carousel
                     slides={[
-                        { tag: 'Nouveau', title: 'Composants prêts à l’emploi', desc: 'Toute la bibliothèque en un seul import.', bg: 'var(--accent)', fg: 'var(--accent-ink)' },
+                        { tag: 'Nouveau', title: "Composants prêts à l'emploi", desc: 'Toute la bibliothèque en un seul import.', bg: 'var(--accent)', fg: 'var(--accent-ink)' },
                         { tag: 'Thème', title: 'Clair & sombre natifs', desc: 'Un seul jeu de tokens, deux ambiances.', bg: 'var(--ink)', fg: 'var(--bg)' },
                         { tag: 'Système', title: 'Cohérent & réutilisable', desc: 'Copiez les variables, tout hérite du style.', bg: 'var(--surface2)', fg: 'var(--ink)' },
                     ]}
@@ -872,7 +870,7 @@ function DesignSystemContent() {
             </Section>
 
             <footer className="mt-[70px] border-t border-line pt-6 flex flex-wrap justify-between gap-3.5 items-center">
-                <Logo withLabel={false} />
+                <Logo />
                 <MonoText size="xs">Design system · {isDark ? 'thème sombre' : 'thème clair'}</MonoText>
             </footer>
         </div>

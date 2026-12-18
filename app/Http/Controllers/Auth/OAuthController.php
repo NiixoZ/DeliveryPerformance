@@ -18,8 +18,8 @@ use Symfony\Component\HttpFoundation\Response;
  * so only configured providers are ever reachable. Socialite itself is an
  * optional dependency: if it isn't installed we fail gracefully with a message
  * rather than a fatal error, which keeps the app healthy until you run
- * `composer require laravel/socialite` (plus any community driver, e.g.
- * `composer require socialiteproviders/discord`).
+ * 'composer require laravel/socialite' (plus any community driver, e.g.
+ * 'composer require socialiteproviders/discord').
  */
 class OAuthController extends Controller
 {
@@ -33,14 +33,14 @@ class OAuthController extends Controller
         if (! OAuthProviders::isEnabled($provider)) {
             return redirect()->route('login')->with(
                 'status',
-                "La connexion « {$provider} » n'est pas encore configurée."
+                "La connexion '{$provider}' n'est pas encore configurée."
             );
         }
 
         if (! $this->socialiteInstalled()) {
             return redirect()->route('login')->with(
                 'status',
-                "Connexion « {$provider} » indisponible : exécutez `composer require laravel/socialite`."
+                "Connexion '{$provider}' indisponible: exécutez 'composer require laravel/socialite'."
             );
         }
 
@@ -63,7 +63,7 @@ class OAuthController extends Controller
         if (blank($oauthUser->getEmail())) {
             return redirect()->route('login')->with(
                 'status',
-                "Le fournisseur « {$provider} » n'a pas partagé d'adresse email."
+                "Le fournisseur '{$provider}' n'a pas partagé d'adresse email."
             );
         }
 

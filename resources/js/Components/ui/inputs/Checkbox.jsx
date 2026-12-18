@@ -4,8 +4,8 @@ import cn from '@/Components/ui/utils/cn';
 
 /**
  * Custom-styled checkbox backed by a real (visually hidden) native
- * `<input type="checkbox">`, so it's a drop-in replacement anywhere a
- * plain checkbox is expected — `onChange` still receives the native event.
+ * '<input type="checkbox">', so it's a drop-in replacement anywhere a
+ * plain checkbox is expected — 'onChange' still receives the native event.
  */
 const Checkbox = forwardRef(function Checkbox({ label, className, checked, ...rest }, ref) {
     return (

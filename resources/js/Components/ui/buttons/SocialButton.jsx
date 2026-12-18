@@ -10,10 +10,10 @@ import TwitterLogo from '@assets/svg/logo/social/twitter.svg';
 import YoutubeLogo from '@assets/svg/logo/social/youtube.svg';
 
 /**
- * Brand catalog. `bg`/`text` carry each provider's official palette; `google`
+ * Brand catalog. 'bg'/'text' carry each provider's official palette; 'google'
  * stays theme-aware (surface + ink) since its mark is multi-color and reads on
  * both light and dark. Add a provider by dropping its SVG in
- * `resources/assets/svg/logo/social/` and adding a row here.
+ * 'resources/assets/svg/logo/social/' and adding a row here.
  */
 const PROVIDERS = {
     apple: { label: 'Apple', Logo: AppleLogo, bg: 'bg-black', text: 'text-white' },
@@ -39,8 +39,8 @@ const SIZES = {
 
 /**
  * A single social / OAuth provider button, styled to the Solaris system.
- * Renders a `<button>` by default; pass `as="a"` (with `href`) for the OAuth
- * redirect link. `iconOnly` drops the label, `square` swaps the pill for a
+ * Renders a '<button>' by default; pass 'as="a"' (with 'href') for the OAuth
+ * redirect link. 'iconOnly' drops the label, 'square' swaps the pill for a
  * soft-rounded square.
  */
 export default function SocialButton({
@@ -61,14 +61,13 @@ export default function SocialButton({
         <Tag
             disabled={isButton ? disabled : undefined}
             aria-disabled={!isButton && disabled ? true : undefined}
-            data-cursor
             className={cn(
                 'inline-flex items-center justify-center gap-2.5',
                 'font-display font-bold tracking-[0.01em] rounded-full border border-line',
                 'cursor-pointer whitespace-nowrap no-underline select-none outline-none',
                 'shadow-warm transition-[transform,box-shadow] duration-150 ease-out',
                 !disabled && 'hover:-translate-y-0.5 active:translate-y-0',
-                // Prop-based (not the `disabled:` variant) so it also applies to as="a",
+                // Prop-based (not the 'disabled:' variant) so it also applies to as="a",
                 // which can't carry the HTML disabled attribute.
                 disabled && 'opacity-45 pointer-events-none grayscale',
                 p.bg,

@@ -8,7 +8,7 @@ const VARIANTS = {
     danger: 'bg-danger text-white',
 };
 
-/** A single filled toast bubble (title + message + icon). Presentational — see `ToastProvider` for the imperative stack. */
+/** A single filled toast bubble (title + message + icon). Presentational — see 'ToastProvider' for the imperative stack. */
 export default function Toast({ variant = 'success', icon = <HiCheck />, title, message, className }) {
     return (
         <div className={cn('flex items-center gap-3.5 rounded-[16px] px-[18px] py-[15px] shadow-warm', VARIANTS[variant] ?? VARIANTS.success, className)}>

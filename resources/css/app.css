@@ -4,8 +4,8 @@
 
 /*
  * Solaris design tokens.
- * Light values are the default; `[data-theme="dark"]` overrides them.
- * `prefers-color-scheme` only applies before the user has made an explicit
+ * Light values are the default; '[data-theme="dark"]' overrides them.
+ * 'prefers-color-scheme' only applies before the user has made an explicit
  * choice (i.e. no data-theme attribute is set yet).
  */
 :root {
@@ -27,41 +27,48 @@
     --warning: #d99a2b;
     --info: #3b7fd6;
     --danger: #d9483a;
+    /* Graphiques (palette validée: série + hors objectif) */
+    --chart-1: #257de0;
+    --chart-alert: #dc3c3d;
 }
 
 :root[data-theme="dark"] {
-    --bg: #221b14;
-    --ink: #f6efe3;
-    --ink-soft: #cebfa9;
-    --muted: #9c8b76;
-    --surface: #2e2620;
-    --surface2: #3b3228;
-    --card: #2a221b;
+    --bg: #222831;
+    --ink: #e9edf2;
+    --ink-soft: #bcc5d1;
+    --muted: #8e9aaa;
+    --surface: #353d4a;
+    --surface2: #404957;
+    --card: #2e3541;
     --accent: #f2894a;
     --accent-soft: #f7a268;
-    --accent-ink: #221b14;
-    --sand: #8a7454;
-    --line: rgba(246, 235, 220, .14);
-    --line-soft: rgba(246, 235, 220, .07);
-    --shadow: 22px 30px 70px -30px rgba(0, 0, 0, .5);
+    --accent-ink: #1f252e;
+    --sand: #6f7d90;
+    --line: rgba(226, 234, 245, .17);
+    --line-soft: rgba(226, 234, 245, .09);
+    --shadow: 22px 30px 70px -30px rgba(6, 9, 14, .6);
+    --chart-1: #338ced;
+    --chart-alert: #eb6263;
 }
 
 @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-        --bg: #221b14;
-        --ink: #f6efe3;
-        --ink-soft: #cebfa9;
-        --muted: #9c8b76;
-        --surface: #2e2620;
-        --surface2: #3b3228;
-        --card: #2a221b;
+        --bg: #222831;
+        --ink: #e9edf2;
+        --ink-soft: #bcc5d1;
+        --muted: #8e9aaa;
+        --surface: #353d4a;
+        --surface2: #404957;
+        --card: #2e3541;
         --accent: #f2894a;
         --accent-soft: #f7a268;
-        --accent-ink: #221b14;
-        --sand: #8a7454;
-        --line: rgba(246, 235, 220, .14);
-        --line-soft: rgba(246, 235, 220, .07);
-        --shadow: 22px 30px 70px -30px rgba(0, 0, 0, .5);
+        --accent-ink: #1f252e;
+        --sand: #6f7d90;
+        --line: rgba(226, 234, 245, .17);
+        --line-soft: rgba(226, 234, 245, .09);
+        --shadow: 22px 30px 70px -30px rgba(6, 9, 14, .6);
+        --chart-1: #338ced;
+        --chart-alert: #eb6263;
     }
 }
 
@@ -78,14 +85,6 @@ body {
 ::selection {
     background: var(--accent);
     color: var(--accent-ink);
-}
-
-/* Hides every native cursor while <CustomCursor> is mounted and enabled, so it
-   can draw its own. Pages opt out via a `customCursor = false` static on the
-   page component (see resources/js/app.jsx). */
-body.cc-active,
-body.cc-active * {
-    cursor: none !important;
 }
 
 /* Custom range slider thumbs used by RangeSlider / DualRangeSlider */
